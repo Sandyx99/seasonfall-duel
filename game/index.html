@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seasonfall Duel — a card game of four seasons</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<canvas id="fireflies" aria-hidden="true"></canvas>
+<main id="app">
+  <section id="screen-title" class="screen">
+    <div class="title-fan" id="title-fan" aria-hidden="true"></div>
+    <p class="eyebrow">A DUELING CARD GAME OF FOUR SEASONS</p>
+    <h1 class="game-title">SEASONFALL<br><span>DUEL</span></h1>
+    <p class="tagline">Win the three lanes. Chain one suit for Harmony.
+      Ember scorches Thorn, Thorn drinks Tide, Tide quenches Ember — and Gilt bends every rule.</p>
+    <div class="patron-row" id="patron-row" role="group" aria-label="Choose your patron relic"></div>
+    <button id="btn-start" class="big-button">Begin the duel <kbd>Enter</kbd></button>
+    <p class="howto">Click a card, then a lane &nbsp;·&nbsp; keys <kbd>1</kbd>–<kbd>7</kbd> pick a card,
+      <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd> play it &nbsp;·&nbsp; <kbd>Space</kbd> ends your turn &nbsp;·&nbsp; <kbd>M</kbd> sound</p>
+    <p class="ladder-note" id="ladder-note"></p>
+  </section>
+
+  <section id="screen-duel" class="screen hidden">
+    <header id="rival-bar" class="duelist-bar"></header>
+    <div id="intent-banner" role="status"></div>
+    <div id="lanes" aria-label="The three lanes"></div>
+    <div id="middle-strip">
+      <div id="turn-orb"></div>
+      <ol id="battle-log" aria-live="polite"></ol>
+      <button id="btn-end" class="big-button small">End turn <kbd>Space</kbd></button>
+    </div>
+    <footer id="player-bar" class="duelist-bar"></footer>
+    <div id="hand" aria-label="Your hand"></div>
+  </section>
+
+  <section id="screen-end" class="screen hidden">
+    <div class="title-fan" id="end-fan" aria-hidden="true"></div>
+    <p class="eyebrow" id="end-eyebrow">THE DUEL IS DECIDED</p>
+    <h1 class="game-title" id="end-title">VICTORY</h1>
+    <p class="tagline" id="end-text"></p>
+    <div id="end-stats"></div>
+    <button id="btn-again" class="big-button">Duel again <kbd>Enter</kbd></button>
+    <button id="btn-title" class="ghost-button">Back to the title</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
